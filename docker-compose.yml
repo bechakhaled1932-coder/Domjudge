@@ -32,6 +32,7 @@ services:
     container_name: domjudge-judgehost
     restart: always
     privileged: true
+    #cgroupns: host
     depends_on:
       - domserver
     environment:
